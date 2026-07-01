@@ -1,0 +1,477 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ikodiyas — Visual Storytelling Studio</title>
+    <meta name="description" content="Ikodiyas is a modern, tech-forward creative studio. We help creators and brands turn ideas into powerful content experiences — from editing to publishing and growth.">
+    <meta name="author" content="Ikodiyas">
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/ico" href="favicon.png">
+    <!-- CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/lib/bootstrap-5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/swiper/swiper.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/node-cursor/node-cursor.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/scrollTop/scroll-top.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting-cells.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/glightbox/glightbox.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="pageload-container">
+        <div class="page-loader">
+            <div class="loader-img"><img src="assets/img/loader/1.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/2.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/3.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/4.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/5.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/6.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/7.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/8.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/9.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/10.webp" alt="img"></div>
+        </div>
+         <div class="loader-text title-page-name" data-splitting >Ikodiyas</div>
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <div class="loader-counter">0%</div>
+        </div>
+    </div>
+    <!-- custom cursor -->
+    <div class="node zoom-cursor" id="node"></div>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="menu-icon node-hover"></div>
+        <!-- navigation icon-->
+        <div class="wrap-nav">
+            <div class="text-menu">menu</div>
+            <div class="icon-nav">
+                <span class="icon-nav-1"></span>
+                <span class="icon-nav-2"></span>
+            </div>
+        </div>
+        <div class="mob-nav">
+            <div class="full-nav">
+                <div class="wrap-menu-img imgBox">
+                    <div class="p-works-item menu-bg home-page" data-menu-bg="assets/img/works/1.webp"></div>
+                    <div class="p-works-item menu-bg about-page" data-menu-bg="assets/img/works/2.webp"></div>
+                    <div class="p-works-item menu-bg portfolio-page" data-menu-bg="assets/img/works/3.webp"></div>
+                    <div class="p-works-item menu-bg single-project" data-menu-bg="assets/img/works/6.webp"></div>
+                    <div class="p-works-item menu-bg blog-page" data-menu-bg="assets/img/works/4.webp"></div>
+                    <div class="p-works-item menu-bg contact-page" data-menu-bg="assets/img/works/5.webp"></div>
+                </div>
+                <div class="section-scrollbar-demo-menu">
+                    <div class="full-nav-links restart-demo basic-staggering-demo">
+                        <ul>
+                            <li class="nav-img">
+                                <a class="node-hover" data-page="home-page" data-bs-toggle="collapse"
+                                    href="#item-collapse-1" role="button" aria-expanded="false"
+                                    aria-controls="item-collapse-1">Home</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-1">
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Home</a></li><li><a class="node-hover" href="home-slider.html" data-page="home-page">Slider</a>
+                                    </li>
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Studio</a>
+                                    </li>
+                                    <li><a class="node-hover" href="personal.html" data-page="home-page">Personal</a>
+                                    </li>
+                                    <li><a class="node-hover" href="home-horizontal.html"
+                                            data-page="home-page">Horizontal Layout</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" href="about.html" data-page="about-page">About</a>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-2" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2"
+                                    data-page="portfolio-page">Portfolio</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-2">
+                                    <li><a class="node-hover" href="portfolio-grid.html" data-page="portfolio-page">Grid
+                                            Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-stack.html"
+                                            data-page="portfolio-page">Stack Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-horizontal.html"
+                                            data-page="portfolio-page">Horizontal Layout</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-3" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2" data-page="blog-page">Blog</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-3">
+                                    <li><a class="node-hover" href="blog.html" data-page="blog-page">Resent Post</a>
+                                    </li>
+                                    <li><a class="node-hover" href="single-post.html" data-page="blog-page">Single
+                                            Post</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover el" href="contact.html" data-page="contact-page">Contacts</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="top-layer"></div>
+            </div><!-- /.full-nav -->
+        </div><!-- /.mob-nav -->
+    </nav>
+    <!-- Main Content -->
+    <div id="scrollContainer" class="wrap-content">
+        <div id="scrollContent" data-barba="wrapper">
+            <div class="load-container">
+                <div class="loading-screen"></div>
+            </div>
+            <div class="barba-wrap" data-barba="container" data-barba-namespace="home-page">
+                <div class="scrollbar">
+                    <section class="p-sec-about">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-xl-6 col-lg-7 col-md-7 p-about-info order-md-1 order-2">
+                                    <h6 class="s-title a-text-top-bottom"><span class="icon-title"></span>Visual Storytelling</h6>
+                                    <h1 class="title-page-name" data-splitting>Ikodiyas Studio</h1>
+                                    <p class="sub-title-2" data-splitting="words">
+                                        We help creators and brands turn ideas into powerful content experiences.
+                                        From cinematic edits to publishing and growth analytics — every clip matters
+                                        and every story counts.
+                                    </p>
+                                    <div class="white-button node-hover">
+                                        <a class="button-pos" href="about.html">Who We Are<span
+                                                class="btn-bg-1"></span><span class="btn-bg-2"></span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-xl-6 col-lg-5 col-md-5 user-about-img order-md-2 order-1">
+                                    <img class="img-fluid rounded-circle" src="assets/img/3.webp" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Animation Line -->
+                        <div class="line-container">
+                            <div class="p-line">
+                                <div class="p-square"></div>
+                            </div>
+                            <div class="p-line">
+                                <div class="p-square"></div>
+                            </div>
+                            <div class="p-line">
+                                <div class="p-square"></div>
+                            </div>
+                            <div class="p-line">
+                                <div class="p-square"></div>
+                            </div>
+                            <div class="p-line">
+                                <div class="p-square"></div>
+                            </div>
+                        </div>
+                        <!-- Mouse Effect -->
+                        <div class="bg-mouse-effect"></div>
+                    </section>
+                    <!-- Parallax Section -->
+                    <section class="plx-tagline change-menu-color">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h3 class="our-mission-video text-fill-scroll">
+                                        Our mission is simple: to empower brands and businesses with compelling design
+                                        and marketing solutions that leave a lasting impact. We believe that every
+                                        project is an opportunity to make the ordinary extraordinary.
+                                    </h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="parallax-video">
+                            <video class="prlx-video"
+                                src="https://cdn.pixabay.com/video/2015/10/16/1044-142621375_large.mp4" autoplay loop
+                                muted></video>
+                        </div>
+                    </section>
+                    <!-- Services Section -->
+                    <section class="section">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h6 class="s-title"><span class="icon-title"></span>Services</h6>
+                                </div>
+                            </div>
+                            <div class="services-list">
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-1"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Graphic Design</h2>
+                                        <p>
+                                            We believe in the power of visual storytelling. Our graphic
+                                            design services cover a wide spectrum, including print
+                                            materials, packaging, advertising, and digital assets. Each
+                                            design is meticulously crafted to communicate your message
+                                            effectively. Let us breathe life into your visual
+                                            communications
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-2"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Branding & Identity</h2>
+                                        <p>
+                                            The goal is to develop a brand personality that resonates with
+                                            target audiences, differentiates the business from
+                                            competitors, and fosters recognition, trust, and loyalty. It
+                                            covers everything from brand strategy and positioning to the
+                                            design of brand assets that reflect a company's values and
+                                            mission
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-3"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Web Development</h2>
+                                        <p>
+                                            Your website is often the first point of contact with your
+                                            audience. Our web design and development services ensure that
+                                            your online presence is not only visually stunning but also
+                                            user-friendly and high-performing. Let's make your website an
+                                            experience to remember
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-4"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Marketing & Strategy</h2>
+                                        <p>
+                                            Our marketing services are data-driven and results-oriented.
+                                            We work with you to create marketing strategies and campaigns
+                                            that boost your brand's visibility, engage your audience, and
+                                            drive growth. Let's turn your marketing into a journey of
+                                            success
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Fun Facts Section-->
+                    <div class="fun-facts">
+                        <div class="container">
+                            <div class="row text-center data-img" data-img="assets/img/4.webp">
+                                <div class="col-sm-4 fact-item number-attribute">
+                                    <span class="anime-number" data-number="147">0</span>
+                                    <p>Project Done</p>
+                                </div>
+                                <div class="col-sm-4 fact-item">
+                                    <span class="anime-number" data-number="1584">0</span>
+                                    <p>Hours Of Work</p>
+                                </div>
+                                <div class="col-sm-4 fact-item">
+                                    <span class="anime-number" data-number="857">0</span>
+                                    <p>Cups Of Coffee</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <section class="section section-works">
+                        <!-- Projects -->
+                        <div class="wrap-fs-img">
+                            <div id="app"></div>
+                        </div>
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h6 class="s-title"><span class="icon-title"></span>Works</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="container items-wrapper" id="itemsWrapper">
+                            <div class="row row-works">
+                                <figure class="img-wrap col-md-12">
+                                    <div class="img-box zoom-el">
+                                        <a class="project-link" href="single-project-1.html">
+                                            <img class="p-img grid__item-img" src="assets/img/works/1.webp" 
+                                                alt="image of ceramic piece" data-webgl-media>
+                                            <img class="p-img grid__item-img grid__item-img--large"
+                                                src="assets/img/works/1.webp"  alt="image of ceramic piece">
+                                        </a>
+                                    </div>
+                                    <figcaption class="img-box"><span>Graphic Design</span>Colorful Mosaic</figcaption>
+                                </figure>
+                            </div>
+                            <div class="row row-works">
+                                <figure class="img-wrap col-md-12">
+                                    <div class="img-box zoom-el">
+                                        <a class="project-link" href="single-project-2.html">
+                                            <img class="p-img grid__item-img" src="assets/img/works/2.webp" 
+                                                alt="image of ceramic piece" data-webgl-media>
+                                            <img class="p-img grid__item-img grid__item-img--large"
+                                                src="assets/img/works/2.webp"  alt="image of ceramic piece">
+                                        </a>
+                                    </div>
+                                    <figcaption class="img-box"><span>Photography</span>Polygonal Design</figcaption>
+                                </figure>
+                            </div>
+                            <div class="row row-works">
+                                <figure class="img-wrap col-md-12">
+                                    <div class="img-box zoom-el">
+                                        <a class="project-link" href="single-project-3.html">
+                                            <img class="p-img grid__item-img" src="assets/img/works/3.webp" 
+                                                alt="image of ceramic piece" data-webgl-media>
+                                            <img class="p-img grid__item-img grid__item-img--large"
+                                                src="assets/img/works/3.webp"  alt="image of ceramic piece">
+                                        </a>
+                                    </div>
+                                    <figcaption class="img-box"><span>Ui/Ux</span>Geometric Shapes</figcaption>
+                                </figure>
+                            </div>
+                            <div class="row row-works">
+                                <figure class="img-wrap col-md-12">
+                                    <div class="img-box zoom-el">
+                                        <a class="project-link" href="single-project-4.html">
+                                            <img class="p-img grid__item-img" src="assets/img/works/4.webp" 
+                                                alt="image of ceramic piece" data-webgl-media>
+                                            <img class="p-img grid__item-img grid__item-img--large"
+                                                src="assets/img/works/4.webp"  alt="image of ceramic piece">
+                                        </a>
+                                    </div>
+                                    <figcaption class="img-box"><span>Graphic Design</span>Ribbon Banner</figcaption>
+                                </figure>
+                            </div>
+                            <div class="row row-works">
+                                <figure class="img-wrap col-md-12">
+                                    <div class="img-box zoom-el">
+                                        <a class="project-link" href="single-project-5.html">
+                                            <img class="p-img grid__item-img" src="assets/img/works/5.webp" 
+                                                alt="image of ceramic piece" data-webgl-media>
+                                            <img class="p-img grid__item-img grid__item-img--large"
+                                                src="assets/img/works/5.webp"  alt="image of ceramic piece">
+                                        </a>
+                                    </div>
+                                    <figcaption class="img-box"><span>Photography</span>Abstract</figcaption>
+                                </figure>
+                            </div>
+                            <div class="row row-works">
+                                <figure class="img-wrap col-md-12">
+                                    <div class="img-box zoom-el">
+                                        <a class="project-link" href="single-project-6.html">
+                                            <img class="p-img grid__item-img" src="assets/img/works/6.webp" 
+                                                alt="image of ceramic piece" data-webgl-media>
+                                            <img class="p-img grid__item-img grid__item-img--large"
+                                                src="assets/img/works/6.webp"  alt="image of ceramic piece">
+                                        </a>
+                                    </div>
+                                    <figcaption class="img-box"><span>web design</span>Music Concept</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Parallax Section -->
+                    <section class="plx-tagline change-menu-color">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h6 class="main-title">Get Started Today</h6>
+                                    <h3>
+                                        Contact us today for a free consultation. Let's explore how
+                                        Ikodiyas can help you achieve your digital goals.
+                                    </h3>
+                                    <div class="button white-button node-hover">
+                                        <a class="button-pos" href="contact.html">Contacts<span></span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="parallax-img data-img" data-img="assets/img/parallax/2.webp"></div>
+                    </section>
+                </div><!-- /.scrollbar -->
+                <!-- Footer Section -->
+                <footer class="footer">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="footer-menu">
+                                    <ul>
+                                        <li><a class="node-hover" href="about.html">About</a>
+                                        </li>
+                                        <li><a class="node-hover" href="portfolio-grid.html">Portfolio</a></li>
+                                        <li><a class="node-hover" href="blog.html">Blog</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="contacts-info">
+                                    <span>Lagos, Nigeria · Global Remote</span>
+                                    <span>WhatsApp · Book a Consult</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <span class="ftr-email">hello@ikodiyas.com</span>
+                            </div>
+                        </div>
+                        <div class="copyright">
+                            <p>&copy; 2026 Ikodiyas. Every Clip Matters. Every Story Counts.</p>
+                            <div class="social-link">
+                                <a href="https://x.com/" class="node-hover wrap-button-link">
+                                    <span>tw</span>
+                                    <span class="button-link-hover">tw</span>
+                                </a>
+                                <a href="https://www.facebook.com/" class="node-hover wrap-button-link">
+                                    <span>fb</span>
+                                    <span class="button-link-hover">fb</span>
+                                </a>
+                                <a href="https://www.instagram.com/" class="node-hover wrap-button-link">
+                                    <span>in</span>
+                                    <span class="button-link-hover">in</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div><!-- /.wrap-content -->
+    <!-- Scroll Top Button -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- Scripts -->
+    <script src="assets/js/googlemap.js"></script>
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCLP7vS2Gto8vLFtVv-H28mTsK0V9MzM8E&amp;callback=initMap&amp;loading=async"></script>
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/lib/swiper/swiper.min.js"></script>
+    <script src="assets/lib/bootstrap-5.3.2/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/lib/node-cursor/node-cursor.js"></script>
+    <script src="assets/lib/scrollTop/scroll-top.js"></script>
+    <script src="assets/js/main-threee209.js?v=1.0.0"></script>
+    <script src="assets/lib/contact-form/validator.min.js"></script>
+    <script src="assets/lib/contact-form/form-scripts.js"></script>
+    <script src="assets/lib/splitting/splitting.min.js"></script>
+    <script src="assets/lib/glightbox/glightbox.js"></script>
+    <script src="assets/js/indexe209.js?v=1.0.0"></script>
+</body>
+
+
+</html>

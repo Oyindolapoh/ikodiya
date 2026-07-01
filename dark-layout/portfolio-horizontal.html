@@ -1,0 +1,380 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ikodiyas — Visual Storytelling Studio</title>
+    <meta name="description" content="Ikodiyas is a modern, tech-forward creative studio. We help creators and brands turn ideas into powerful content experiences — from editing to publishing and growth.">
+    <meta name="author" content="Ikodiyas">
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/ico" href="favicon.png">
+    <!-- CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/lib/bootstrap-5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/swiper/swiper.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/node-cursor/node-cursor.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/scrollTop/scroll-top.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting-cells.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/glightbox/glightbox.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="pageload-container">
+        <div class="page-loader">
+            <div class="loader-img"><img src="assets/img/loader/1.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/2.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/3.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/4.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/5.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/6.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/7.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/8.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/9.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/10.webp" alt="img"></div>
+        </div>
+         <div class="loader-text title-page-name" data-splitting >Ikodiyas</div>
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <div class="loader-counter">0%</div>
+        </div>
+    </div>
+    <!-- custom cursor -->
+    <div class="node zoom-cursor" id="node"></div>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="menu-icon node-hover"></div>
+        <!-- navigation icon-->
+        <div class="wrap-nav">
+            <div class="text-menu">menu</div>
+            <div class="icon-nav">
+                <span class="icon-nav-1"></span>
+                <span class="icon-nav-2"></span>
+            </div>
+        </div>
+        <div class="mob-nav">
+            <div class="full-nav">
+                <div class="wrap-menu-img imgBox">
+                    <div class="p-works-item menu-bg home-page" data-menu-bg="assets/img/works/1.webp"></div>
+                    <div class="p-works-item menu-bg about-page" data-menu-bg="assets/img/works/2.webp"></div>
+                    <div class="p-works-item menu-bg portfolio-page" data-menu-bg="assets/img/works/3.webp"></div>
+                    <div class="p-works-item menu-bg single-project" data-menu-bg="assets/img/works/6.webp"></div>
+                    <div class="p-works-item menu-bg blog-page" data-menu-bg="assets/img/works/4.webp"></div>
+                    <div class="p-works-item menu-bg contact-page" data-menu-bg="assets/img/works/5.webp"></div>
+                </div>
+                <div class="section-scrollbar-demo-menu">
+                    <div class="full-nav-links restart-demo basic-staggering-demo">
+                        <ul>
+                            <li class="nav-img">
+                                <a class="node-hover" data-page="home-page" data-bs-toggle="collapse"
+                                    href="#item-collapse-1" role="button" aria-expanded="false"
+                                    aria-controls="item-collapse-1">Home</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-1">
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Home</a></li><li><a class="node-hover" href="home-slider.html" data-page="home-page">Slider</a>
+                                    </li>
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Studio</a>
+                                    </li>
+                                    <li><a class="node-hover" href="personal.html" data-page="home-page">Personal</a>
+                                    </li>
+                                    <li><a class="node-hover" href="home-horizontal.html"
+                                            data-page="home-page">Horizontal Layout</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" href="about.html" data-page="about-page">About</a>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-2" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2"
+                                    data-page="portfolio-page">Portfolio</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-2">
+                                    <li><a class="node-hover" href="portfolio-grid.html" data-page="portfolio-page">Grid
+                                            Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-stack.html"
+                                            data-page="portfolio-page">Stack Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-horizontal.html"
+                                            data-page="portfolio-page">Horizontal Layout</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-3" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2" data-page="blog-page">Blog</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-3">
+                                    <li><a class="node-hover" href="blog.html" data-page="blog-page">Resent Post</a>
+                                    </li>
+                                    <li><a class="node-hover" href="single-post.html" data-page="blog-page">Single
+                                            Post</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover el" href="contact.html" data-page="contact-page">Contacts</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="top-layer"></div>
+            </div><!-- /.full-nav -->
+        </div><!-- /.mob-nav -->
+    </nav>
+    <div class="wrap-content">
+        <div class="htl-main-wap" data-barba="wrapper">
+            <div class="load-container">
+                <div class="loading-screen"></div>
+            </div>
+            <div class="barba-wrap" data-barba="container" data-barba-namespace="portfolio-page">
+                <div class="horizontal-scroll">
+                    <div id="app"></div>
+                    <!-- Scroll Container -->
+                    <div class="h-scrollbar scroll-container">
+                        <div class="hz-wrap-header scroll-section">
+                            <!-- Header Section -->
+                            <section class="section head-page">
+                                <div class=" head-page-container">
+                                    <div class="row">
+                                        <div class="col-md-12 head-page-text">
+                                            <h1>Portfolio</h1>
+                                            <p class="des-page">
+                                                Welcome to my portfolio of creative works. Here, you'll find a curated
+                                                selection of projects that showcase my skills, creativity and dedication
+                                                to
+                                                delivering exceptional results
+                                            </p>
+                                            <div class="button white-button node-hover">
+                                                <a class="button-pos" href="contact.html">Our Contacts<span></span></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="social-link-container">
+                                    <div class="social-link">
+                                        <a href="https://www.behance.net/" class="node-hover wrap-button-link">
+                                            <span>Behance</span>
+                                            <span class="button-link-hover">Behance</span>
+                                        </a>
+                                        <a href="https://dribbble.com/" class="node-hover wrap-button-link">
+                                            <span>Dribbble</span>
+                                            <span class="button-link-hover">Dribbble</span>
+                                        </a>
+                                    </div>
+                                    <div class="htl-scroll">
+                                        <div>Scroll<span></span></div>
+                                    </div>
+                                </div>
+                                <!-- Animation Line -->
+                                <div class="line-container">
+                                    <div class="p-line">
+                                        <div class="p-square"></div>
+                                    </div>
+                                    <div class="p-line">
+                                        <div class="p-square"></div>
+                                    </div>
+                                    <div class="p-line">
+                                        <div class="p-square"></div>
+                                    </div>
+                                </div>
+                            </section>
+                            <!-- Mouse Effect -->
+                            <div class="bg-mouse-effect"></div>
+                        </div>
+                        <div class="scroll-section marquee-section">
+                            <div class="marquee-1">
+                                <div class="marquee-content">Resent Works<span>&#10039;</span></div>
+                            </div>
+                            <div class="marquee-2">
+                                <div class="marquee-content">Portfolio</div>
+                            </div>
+                        </div>
+                        <!-- Works Section -->
+                        <div class="hrz-portfolio-section scroll-section" id="htl-project-link">
+                            <div class="items-wrapper" id="itemsWrapper">
+                                <!-- item-1 -->
+                                <div class="hrz-row-works change-menu-color">
+                                    <figure class="hrz-img-wrap">
+                                        <div class="hrz-img-box zoom-el">
+                                            <a class="hrz-project-link" href="single-project-1.html">
+                                                <img class="p-img grid__item-img" src="assets/img/works/1.webp" 
+                                                    alt="image of ceramic piece" data-webgl-media>
+                                                <img class="p-img grid__item-img grid__item-img--large"
+                                                    src="assets/img/works/1.webp"  alt="image of ceramic piece">
+                                            </a>
+                                        </div>
+                                        <figcaption>
+                                            <p>Video Editing</p>
+                                            <span>Creator Reel Series</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                                <!-- item-2 -->
+                                <div class="hrz-row-works change-menu-color">
+                                    <figure class="hrz-img-wrap">
+                                        <div class="hrz-img-box zoom-el">
+                                            <a class="hrz-project-link" href="single-project-2.html">
+                                                <img class="p-img grid__item-img" src="assets/img/works/2.webp" 
+                                                    alt="image of ceramic piece" data-webgl-media>
+                                                <img class="p-img grid__item-img grid__item-img--large"
+                                                    src="assets/img/works/2.webp"  alt="image of ceramic piece">
+                                            </a>
+                                        </div>
+                                        <figcaption>
+                                            <p>Content Strategy</p>
+                                            <span>Brand Campaign</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                                <!-- item-3 -->
+                                <div class="hrz-row-works change-menu-color">
+                                    <figure class="hrz-img-wrap">
+                                        <div class="hrz-img-box zoom-el">
+                                            <a class="hrz-project-link" href="single-project-3.html">
+                                                <img class="p-img grid__item-img" src="assets/img/works/3.webp" 
+                                                    alt="image of ceramic piece" data-webgl-media>
+                                                <img class="p-img grid__item-img grid__item-img--large"
+                                                    src="assets/img/works/3.webp"  alt="image of ceramic piece">
+                                            </a>
+                                        </div>
+                                        <figcaption>
+                                            <p>Ui/Ux</p>
+                                            <span>YouTube Growth</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                                <!-- item-4 -->
+                                <div class="hrz-row-works change-menu-color">
+                                    <figure class="hrz-img-wrap">
+                                        <div class="hrz-img-box zoom-el">
+                                            <a class="hrz-project-link" href="single-project-4.html">
+                                                <img class="p-img grid__item-img" src="assets/img/works/4.webp" 
+                                                    alt="image of ceramic piece" data-webgl-media>
+                                                <img class="p-img grid__item-img grid__item-img--large"
+                                                    src="assets/img/works/4.webp"  alt="image of ceramic piece">
+                                            </a>
+                                        </div>
+                                        <figcaption>
+                                            <p>Video Editing</p>
+                                            <span>Podcast Highlights</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                                <!-- item-5 -->
+                                <div class="hrz-row-works change-menu-color">
+                                    <figure class="hrz-img-wrap">
+                                        <div class="hrz-img-box zoom-el">
+                                            <a class="hrz-project-link" href="single-project-5.html">
+                                                <img class="p-img grid__item-img" src="assets/img/works/5.webp" 
+                                                    alt="image of ceramic piece" data-webgl-media>
+                                                <img class="p-img grid__item-img grid__item-img--large"
+                                                    src="assets/img/works/5.webp"  alt="image of ceramic piece">
+                                            </a>
+                                        </div>
+                                        <figcaption>
+                                            <p>Content Strategy</p>
+                                            <span>NGO Storytelling</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                                <!-- item-6 -->
+                                <div class="hrz-row-works change-menu-color">
+                                    <figure class="hrz-img-wrap">
+                                        <div class="hrz-img-box zoom-el">
+                                            <a class="hrz-project-link" href="single-project-6.html">
+                                                <img class="p-img grid__item-img" src="assets/img/works/6.webp" 
+                                                    alt="image of ceramic piece" data-webgl-media>
+                                                <img class="p-img grid__item-img grid__item-img--large"
+                                                    src="assets/img/works/6.webp"  alt="image of ceramic piece">
+                                            </a>
+                                        </div>
+                                        <figcaption>
+                                            <p>web design</p>
+                                            <span>Course Launch</span>
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- TAGLINE SECTION -->
+                        <div class="htl-section htl-section-tag tagline-marquee-scroll scroll-section">
+                            <div class="htl-tagline-1">We <span>Design</span></div>
+                            <div class="htl-tagline-2">And Build</div>
+                            <div class="htl-tagline-3"><span>Beautiful</span></div>
+                            <div class="htl-tagline-4">Digital</div>
+                            <div class="htl-tagline-5">Product</div>
+                        </div>
+                        <!-- Footer Section -->
+                        <footer class="scroll-section footer">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="footer-menu">
+                                            <ul>
+                                                <li><a class="node-hover" href="about.html">About</a>
+                                                </li>
+                                                <li><a class="node-hover" href="portfolio-grid.html">Portfolio</a></li>
+                                                <li><a class="node-hover" href="blog.html">Blog</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="contacts-info">
+                                            <span>Lagos, Nigeria · Global Remote</span>
+                                            <span>WhatsApp · Book a Consult</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <span class="ftr-email">hello@ikodiyas.com</span>
+                                    </div>
+                                </div>
+                                <div class="copyright">
+                                    <p>&copy; 2026 Ikodiyas. Every Clip Matters. Every Story Counts.</p>
+                                    <div class="social-link">
+                                        <a href="https://x.com/" class="node-hover wrap-button-link">
+                                          <span>tw</span>
+                                          <span class="button-link-hover">tw</span>
+                                        </a>
+                                        <a href="https://www.facebook.com/" class="node-hover wrap-button-link">
+                                          <span>fb</span>
+                                          <span class="button-link-hover">fb</span>
+                                        </a>
+                                        <a href="https://www.instagram.com/" class="node-hover wrap-button-link">
+                                          <span>in</span>
+                                          <span class="button-link-hover">in</span>
+                                        </a>
+                                      </div>
+                                </div>
+                            </div>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><!-- /.wrap-content -->
+    <!-- Scripts -->
+    <script src="assets/js/googlemap.js"></script>
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCLP7vS2Gto8vLFtVv-H28mTsK0V9MzM8E&amp;callback=initMap&amp;loading=async"></script>
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/lib/swiper/swiper.min.js"></script>
+    <script src="assets/lib/bootstrap-5.3.2/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/lib/node-cursor/node-cursor.js"></script>
+    <script src="assets/lib/scrollTop/scroll-top.js"></script>
+    <script src="assets/js/main-threee209.js?v=1.0.0"></script>
+    <script src="assets/lib/contact-form/validator.min.js"></script>
+    <script src="assets/lib/contact-form/form-scripts.js"></script>
+    <script src="assets/lib/splitting/splitting.min.js"></script>
+    <script src="assets/lib/glightbox/glightbox.js"></script>
+    <script src="assets/js/indexe209.js?v=1.0.0"></script>
+</body>
+
+
+</html>

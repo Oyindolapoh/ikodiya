@@ -1,0 +1,500 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ikodiyas — Visual Storytelling Studio</title>
+    <meta name="description" content="Ikodiyas is a modern, tech-forward creative studio. We help creators and brands turn ideas into powerful content experiences — from editing to publishing and growth.">
+    <meta name="author" content="Ikodiyas">
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/ico" href="favicon.png">
+    <!-- CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/lib/bootstrap-5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/swiper/swiper.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/node-cursor/node-cursor.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/scrollTop/scroll-top.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting-cells.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/glightbox/glightbox.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="pageload-container">
+        <div class="page-loader">
+            <div class="loader-img"><img src="assets/img/loader/1.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/2.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/3.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/4.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/5.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/6.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/7.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/8.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/9.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/10.webp" alt="img"></div>
+        </div>
+         <div class="loader-text title-page-name" data-splitting >Ikodiyas</div>
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <div class="loader-counter">0%</div>
+        </div>
+    </div>
+    <!-- custom cursor -->
+    <div class="node zoom-cursor" id="node"></div>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="menu-icon node-hover"></div>
+        <!-- navigation icon-->
+        <div class="wrap-nav">
+            <div class="text-menu">menu</div>
+            <div class="icon-nav">
+                <span class="icon-nav-1"></span>
+                <span class="icon-nav-2"></span>
+            </div>
+        </div>
+        <div class="mob-nav">
+            <div class="full-nav">
+                <div class="wrap-menu-img imgBox">
+                    <div class="p-works-item menu-bg home-page" data-menu-bg="assets/img/works/1.webp"></div>
+                    <div class="p-works-item menu-bg about-page" data-menu-bg="assets/img/works/2.webp"></div>
+                    <div class="p-works-item menu-bg portfolio-page" data-menu-bg="assets/img/works/3.webp"></div>
+                    <div class="p-works-item menu-bg single-project" data-menu-bg="assets/img/works/6.webp"></div>
+                    <div class="p-works-item menu-bg blog-page" data-menu-bg="assets/img/works/4.webp"></div>
+                    <div class="p-works-item menu-bg contact-page" data-menu-bg="assets/img/works/5.webp"></div>
+                </div>
+                <div class="section-scrollbar-demo-menu">
+                    <div class="full-nav-links restart-demo basic-staggering-demo">
+                        <ul>
+                            <li class="nav-img">
+                                <a class="node-hover" data-page="home-page" data-bs-toggle="collapse"
+                                    href="#item-collapse-1" role="button" aria-expanded="false"
+                                    aria-controls="item-collapse-1">Home</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-1">
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Home</a></li><li><a class="node-hover" href="home-slider.html" data-page="home-page">Slider</a>
+                                    </li>
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Studio</a>
+                                    </li>
+                                    <li><a class="node-hover" href="personal.html" data-page="home-page">Personal</a>
+                                    </li>
+                                    <li><a class="node-hover" href="home-horizontal.html"
+                                            data-page="home-page">Horizontal Layout</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" href="about.html" data-page="about-page">About</a>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-2" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2"
+                                    data-page="portfolio-page">Portfolio</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-2">
+                                    <li><a class="node-hover" href="portfolio-grid.html" data-page="portfolio-page">Grid
+                                            Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-stack.html"
+                                            data-page="portfolio-page">Stack Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-horizontal.html"
+                                            data-page="portfolio-page">Horizontal Layout</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-3" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2" data-page="blog-page">Blog</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-3">
+                                    <li><a class="node-hover" href="blog.html" data-page="blog-page">Resent Post</a>
+                                    </li>
+                                    <li><a class="node-hover" href="single-post.html" data-page="blog-page">Single
+                                            Post</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover el" href="contact.html" data-page="contact-page">Contacts</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="top-layer"></div>
+            </div><!-- /.full-nav -->
+        </div><!-- /.mob-nav -->
+    </nav>
+    <div class="wrap-content">
+        <!-- Main Content -->
+        <div data-barba="wrapper">
+            <div class="load-container">
+                <div class="loading-screen"></div>
+            </div>
+            <div class="barba-wrap" data-barba="container" data-barba-namespace="home-page">
+                <div class="scrollbar">
+                    <div class="wrap-header">
+                        <header class="header-full">
+                            <div class="head-img data-img" data-img="assets/img/1.webp">
+                                <h1>Ikod<span>i</span>yas</h1>
+                                <div class="wrap-head-txt">
+                                    <p>
+                                        A modern, tech-forward creative studio for creators, influencers,
+                                        startups, and brands. We go beyond video editing — your plug-and-play
+                                        content studio from visual storytelling to publishing, repurposing,
+                                        and growth analytics.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Mouse Effect -->
+                            <div class="bg-mouse-effect"></div>
+                        </header>
+                        <!-- About Section -->
+                        <section class="crp-about change-menu-color">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-12 mission-block">
+                                        <h2>
+                                            We help you bring your ideas to life with content that connects,
+                                            converts, and keeps your brand growing — because every clip
+                                            matters and every story counts
+                                        </h2>
+                                    </div>
+                                </div>
+                                <div class="row dsc-block">
+                                    <div class="col-md-6">
+                                        <h4>
+                                            Who we are — a plug-and-play content studio built for the modern creator economy
+                                        </h4>
+                                        <p>
+                                            Ikodiyas helps creators and brands turn ideas into powerful content
+                                            experiences. From visual storytelling and strategic content planning
+                                            to publishing, repurposing, and growth analytics — we simplify the
+                                            entire content lifecycle. Whether you're a college vlogger in Lagos,
+                                            a beauty influencer in Nairobi, or a tech brand in Berlin, we help your
+                                            content stand out, speak up, and scale.
+                                        </p>
+                                    </div>
+                                    <!-- /.col-md-6 -->
+                                    <div class="offset-md-2 col-md-4">
+                                        <div class="button circle-button brown-button node-hover">
+                                            <a class="button-pos" href="about.html">More About
+                                                Us<span></span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <!-- Services Section -->
+                    <section class="section bg-black">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h6 class="s-title"><span class="icon-title"></span>Services</h6>
+                                </div>
+                            </div>
+                            <div class="services-list">
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-1"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Video Editing &amp; Post-Production</h2>
+                                        <p>
+                                            Fast, expressive editing with a cinematic eye and brand-aware
+                                            mindset. From Reels and Shorts to long-form YouTube and ads —
+                                            every video is crafted with precision, personality, and purpose.
+                                            Quick turnaround, consistent quality, platform-optimized delivery.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-2"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Content Strategy &amp; Planning</h2>
+                                        <p>
+                                            Culturally nuanced content curation that understands platform
+                                            trends and audience behavior. We help you plan, brief, and
+                                            execute content that connects — from creative strategy sessions
+                                            to monthly growth snapshots and performance optimization.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-3"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Repurposing &amp; Publishing</h2>
+                                        <p>
+                                            Turn one piece of content into ten. Our Auto-Repurpose Engine
+                                            cuts long-form into branded clips, while Publishing Setup Kits
+                                            connect your edits to Buffer, Notion, or Metricool — so your
+                                            content ships on autopilot.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="services-item">
+                                    <div class="ser-anim-el">
+                                        <div id="mushroom-4"></div>
+                                    </div>
+                                    <div class="service-desc">
+                                        <h2>Creator Tools &amp; Community</h2>
+                                        <p>
+                                            LUT packs, reel templates, caption kits, and courses — plus the
+                                            Ikodiyas Creators Circle for templates, feedback, and mentorship.
+                                            Affordable digital products and community support that grow with
+                                            your brand from nano creator to premium agency.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Pricing Section -->
+                    <section class="section bg-black">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h6 class="s-title"><span class="icon-title"></span>Plans</h6>
+                                </div>
+                            </div>
+                            <div class="row dsc-block" style="margin-top: 72px;">
+                                <div class="col-md-4">
+                                    <h4>Starter</h4>
+                                    <p style="color: #c8a96a; font-size: 24px; margin: 16px 0;">₦20,000 / $20<span style="color: #a6a6a6; font-size: 14px;"> per month</span></p>
+                                    <p>Nano creators &amp; students. 3 edited videos/month, basic transitions, light audio sync. Perfect for getting started.</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h4>Growth</h4>
+                                    <p style="color: #c8a96a; font-size: 24px; margin: 16px 0;">₦75,000 / $65<span style="color: #a6a6a6; font-size: 14px;"> per month</span></p>
+                                    <p>Micro-influencers &amp; small businesses. 8–10 edits/month, thumbnails, color grading, audio mixing.</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h4>Pro</h4>
+                                    <p style="color: #c8a96a; font-size: 24px; margin: 16px 0;">₦200,000+ / $150+<span style="color: #a6a6a6; font-size: 14px;"> per month</span></p>
+                                    <p>Agencies &amp; premium creators. Unlimited edits, priority turnaround, performance consulting.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Fun Facts Section-->
+                    <div class="fun-facts bg-black">
+                        <div class="container">
+                            <div class="row text-center data-img" data-img="assets/img/2.webp">
+                                <div class="col-sm-4 fact-item number-attribute">
+                                    <span class="anime-number" data-number="500">0</span>
+                                    <p>Videos Edited</p>
+                                </div>
+                                <div class="col-sm-4 fact-item">
+                                    <span class="anime-number" data-number="150">0</span>
+                                    <p>Creators Served</p>
+                                </div>
+                                <div class="col-sm-4 fact-item">
+                                    <span class="anime-number" data-number="20">0</span>
+                                    <p>Countries Reached</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Portfolio Section -->
+                    <section class="section works-section bg-black">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h6 class="s-title"><span class="icon-title"></span>Our Work</h6>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <!-- Projects -->
+                                <div class="wrap-fs-img">
+                                    <div id="app"></div>
+                                </div>
+                                <div class="stack-section clearfix" id="itemsWrapper">
+                                    <!--item -->
+                                    <div class="item-wrap zoom-el">
+                                        <a href="single-project-1.html">
+                                            <img class="stack-item grid__item-img" src="assets/img/works/1.webp" 
+                                                alt="img">
+                                            <img class="stack-item grid__item-img grid__item-img--large"
+                                                src="assets/img/works/1.webp"  alt="img">
+
+                                            <div class="stack-item-info">
+                                                <h6 class="main-title">Creator Reel Series</h6>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <!--item -->
+                                    <div class="item-wrap zoom-el">
+                                        <a href="single-project-2.html">
+                                            <img class="stack-item grid__item-img" src="assets/img/works/2.webp" 
+                                                alt="img">
+                                            <img class="stack-item grid__item-img grid__item-img--large"
+                                                src="assets/img/works/2.webp"  alt="img">
+                                            <div class="stack-item-info">
+                                                <h6 class="main-title">Brand Campaign</h6>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <!--item -->
+                                    <div class="item-wrap zoom-el">
+                                        <a href="single-project-3.html">
+                                            <img class="stack-item grid__item-img" src="assets/img/works/3.webp" 
+                                                alt="img">
+                                            <img class="stack-item grid__item-img grid__item-img--large"
+                                                src="assets/img/works/3.webp"  alt="img">
+                                            <div class="stack-item-info">
+                                                <h6 class="main-title">YouTube Growth</h6>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <!--item -->
+                                    <div class="item-wrap zoom-el">
+                                        <a href="single-project-4.html">
+                                            <img class="stack-item grid__item-img" src="assets/img/works/4.webp" 
+                                                alt="img">
+                                            <img class="stack-item grid__item-img grid__item-img--large"
+                                                src="assets/img/works/4.webp"  alt="img">
+                                            <div class="stack-item-info">
+                                                <h6 class="main-title">Podcast Highlights</h6>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <!--item -->
+                                    <div class="item-wrap zoom-el">
+                                        <a href="single-project-5.html">
+                                            <img class="stack-item grid__item-img" src="assets/img/works/5.webp" 
+                                                alt="img">
+                                            <img class="stack-item grid__item-img grid__item-img--large"
+                                                src="assets/img/works/5.webp"  alt="img">
+                                            <div class="stack-item-info">
+                                                <h6 class="main-title">NGO Storytelling</h6>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <!--item -->
+                                    <div class="item-wrap zoom-el">
+                                        <a href="single-project-6.html">
+                                            <img class="stack-item grid__item-img" src="assets/img/works/6.webp" 
+                                                alt="img">
+                                            <img class="stack-item grid__item-img grid__item-img--large"
+                                                src="assets/img/works/6.webp"  alt="img">
+                                            <div class="stack-item-info">
+                                                <h6 class="main-title">Course Launch</h6>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Tagline -->
+                    <div class="tagline-section">
+                        <div class="tagline-marquee-1">
+                            Every Clip Matters. Every Story Counts.<span class="icon-title"></span>Every Clip Matters. Every Story Counts.<span class="icon-title"></span>
+                        </div>
+                        <div class="tagline-marquee-2">
+                            Focus
+                            <div class="img-tagline data-img" data-img="assets/img/tagline/1.webp"></div>
+                            Vision
+                            <div class="img-tagline data-img" data-img="assets/img/tagline/2.webp"></div>
+                            Story
+                            <div class="img-tagline data-img" data-img="assets/img/tagline/3.webp"></div>
+                        </div>
+                    </div>
+                    <!-- Parallax Section -->
+                    <section class="plx-tagline change-menu-color">
+                        <div class="container">
+                            <div class="row">
+                                <div class="offset-md-1 col-md-10">
+                                    <h6 class="main-title">Start Your Content Journey</h6>
+                                    <h3>
+                                        Book a free consult today. Let's explore how Ikodiyas can help your
+                                        content connect, convert, and scale — from Lagos to Berlin and beyond.
+                                    </h3>
+                                    <div class="button white-button node-hover">
+                                        <a class="button-pos" href="contact.html">Contacts<span></span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="parallax-img data-img" data-img="assets/img/parallax/1.webp"></div>
+                    </section>
+                </div><!-- /.scrollbar -->
+                <!-- Footer Section -->
+                <footer class="footer">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="footer-menu">
+                                    <ul>
+                                        <li><a class="node-hover" href="about.html">About</a>
+                                        </li>
+                                        <li><a class="node-hover" href="portfolio-grid.html">Portfolio</a></li>
+                                        <li><a class="node-hover" href="blog.html">Blog</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="contacts-info">
+                                    <span>Lagos, Nigeria · Global Remote</span>
+                                    <span>WhatsApp · Book a Consult</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <span class="ftr-email">hello@ikodiyas.com</span>
+                            </div>
+                        </div>
+                        <div class="copyright">
+                            <p>&copy; 2026 Ikodiyas. Every Clip Matters. Every Story Counts.</p>
+                            <div class="social-link">
+                                <a href="https://x.com/" class="node-hover wrap-button-link">
+                                    <span>tw</span>
+                                    <span class="button-link-hover">tw</span>
+                                </a>
+                                <a href="https://www.facebook.com/" class="node-hover wrap-button-link">
+                                    <span>fb</span>
+                                    <span class="button-link-hover">fb</span>
+                                </a>
+                                <a href="https://www.instagram.com/" class="node-hover wrap-button-link">
+                                    <span>in</span>
+                                    <span class="button-link-hover">in</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div><!-- /.barba-wrap -->
+        </div><!-- wrapper -->
+    </div>
+    <!-- Scroll Top Button -->
+    <div class="progress-wrap node-hover">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- Scripts -->
+    <script src="assets/js/googlemap.js"></script>
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCLP7vS2Gto8vLFtVv-H28mTsK0V9MzM8E&amp;callback=initMap&amp;loading=async"></script>
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/lib/swiper/swiper.min.js"></script>
+    <script src="assets/lib/bootstrap-5.3.2/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/lib/node-cursor/node-cursor.js"></script>
+    <script src="assets/lib/scrollTop/scroll-top.js"></script>
+    <script src="assets/js/main-threee209.js?v=1.0.0"></script>
+    <script src="assets/lib/contact-form/validator.min.js"></script>
+    <script src="assets/lib/contact-form/form-scripts.js"></script>
+    <script src="assets/lib/splitting/splitting.min.js"></script>
+    <script src="assets/lib/glightbox/glightbox.js"></script>
+    <script src="assets/js/indexe209.js?v=1.0.0"></script>
+</body>
+
+
+</html>

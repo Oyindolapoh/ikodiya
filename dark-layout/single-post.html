@@ -1,0 +1,411 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ikodiyas — Visual Storytelling Studio</title>
+    <meta name="description" content="Ikodiyas is a modern, tech-forward creative studio. We help creators and brands turn ideas into powerful content experiences — from editing to publishing and growth.">
+    <meta name="author" content="Ikodiyas">
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/ico" href="favicon.png">
+    <!-- CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/lib/bootstrap-5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/swiper/swiper.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/node-cursor/node-cursor.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/scrollTop/scroll-top.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/splitting/splitting-cells.css">
+    <link rel="stylesheet" type="text/css" href="assets/lib/glightbox/glightbox.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="pageload-container">
+        <div class="page-loader">
+            <div class="loader-img"><img src="assets/img/loader/1.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/2.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/3.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/4.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/5.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/6.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/7.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/8.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/9.webp" alt="img"></div>
+            <div class="loader-img"><img src="assets/img/loader/10.webp" alt="img"></div>
+        </div>
+         <div class="loader-text title-page-name" data-splitting >Ikodiyas</div>
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <div class="loader-counter">0%</div>
+        </div>
+    </div>
+    <!-- custom cursor -->
+    <div class="node zoom-cursor" id="node"></div>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="menu-icon node-hover"></div>
+        <!-- navigation icon-->
+        <div class="wrap-nav">
+            <div class="text-menu">menu</div>
+            <div class="icon-nav">
+                <span class="icon-nav-1"></span>
+                <span class="icon-nav-2"></span>
+            </div>
+        </div>
+        <div class="mob-nav">
+            <div class="full-nav">
+                <div class="wrap-menu-img imgBox">
+                    <div class="p-works-item menu-bg home-page" data-menu-bg="assets/img/works/1.webp"></div>
+                    <div class="p-works-item menu-bg about-page" data-menu-bg="assets/img/works/2.webp"></div>
+                    <div class="p-works-item menu-bg portfolio-page" data-menu-bg="assets/img/works/3.webp"></div>
+                    <div class="p-works-item menu-bg single-project" data-menu-bg="assets/img/works/6.webp"></div>
+                    <div class="p-works-item menu-bg blog-page" data-menu-bg="assets/img/works/4.webp"></div>
+                    <div class="p-works-item menu-bg contact-page" data-menu-bg="assets/img/works/5.webp"></div>
+                </div>
+                <div class="section-scrollbar-demo-menu">
+                    <div class="full-nav-links restart-demo basic-staggering-demo">
+                        <ul>
+                            <li class="nav-img">
+                                <a class="node-hover" data-page="home-page" data-bs-toggle="collapse"
+                                    href="#item-collapse-1" role="button" aria-expanded="false"
+                                    aria-controls="item-collapse-1">Home</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-1">
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Home</a></li><li><a class="node-hover" href="home-slider.html" data-page="home-page">Slider</a>
+                                    </li>
+                                    <li><a class="node-hover" href="index.html" data-page="home-page">Studio</a>
+                                    </li>
+                                    <li><a class="node-hover" href="personal.html" data-page="home-page">Personal</a>
+                                    </li>
+                                    <li><a class="node-hover" href="home-horizontal.html"
+                                            data-page="home-page">Horizontal Layout</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" href="about.html" data-page="about-page">About</a>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-2" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2"
+                                    data-page="portfolio-page">Portfolio</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-2">
+                                    <li><a class="node-hover" href="portfolio-grid.html" data-page="portfolio-page">Grid
+                                            Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-stack.html"
+                                            data-page="portfolio-page">Stack Layout</a></li>
+                                    <li><a class="node-hover" href="portfolio-horizontal.html"
+                                            data-page="portfolio-page">Horizontal Layout</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover" data-bs-toggle="collapse" href="#item-collapse-3" role="button"
+                                    aria-expanded="false" aria-controls="item-collapse-2" data-page="blog-page">Blog</a>
+                                <ul class="str-submenu collapse multi-collapse" id="item-collapse-3">
+                                    <li><a class="node-hover" href="blog.html" data-page="blog-page">Resent Post</a>
+                                    </li>
+                                    <li><a class="node-hover" href="single-post.html" data-page="blog-page">Single
+                                            Post</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-img">
+                                <a class="node-hover el" href="contact.html" data-page="contact-page">Contacts</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="top-layer"></div>
+            </div><!-- /.full-nav -->
+        </div><!-- /.mob-nav -->
+    </nav>
+    <!-- Main Content -->
+    <div id="scrollContainer" class="wrap-content">
+        <div id="scrollContent" data-barba="wrapper">
+            <div class="load-container">
+                <div class="loading-screen"></div>
+            </div>
+            <div class="barba-wrap v-scroll" data-barba="container" data-barba-namespace="blog-page">
+                <div class="scrollbar">
+                    <!-- Header Section -->
+                    <section class="section head-page">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12 head-page-text">
+                                    <h1 class="single-post-title title-page-name" data-splitting>
+                                        15 Things To Know About Travel
+                                    </h1>
+                                </div>
+                            </div>
+                        </div>
+                        <svg id="mySVG" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1504.2 1318.3">
+                            <path class="cls-1"
+                                d="M267.9,0V287.2c0,83.78,67.92,151.7,151.7,151.7h457.2c83.78,0,151.7,67.92,151.7,151.7h0c0,83.78-67.92,151.7-151.7,151.7H251.7c-83.78,0-151.7,67.92-151.7,151.7v1.6c0,83.78,67.92,151.7,151.7,151.7H2336.35"
+                                style="fill: none; stroke: #21252960; stroke-miterlimit: 10; stroke-width: 150px;" />
+                        </svg>
+                    </section>
+                    <!-- Blog Section -->
+                    <section class="container blog-section">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <!-- Blog Category -->
+                                <div class="blog-category-v2">
+                                    <a class="" data-bs-toggle="collapse" href="#collapseExample" role="button"
+                                        aria-expanded="false" aria-controls="collapseExample">
+                                        <svg class="icon-blog-menu ionicon s-ion-icon"
+                                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                            <path
+                                                d="M104 160a56 56 0 1156-56 56.06 56.06 0 01-56 56zM256 160a56 56 0 1156-56 56.06 56.06 0 01-56 56zM408 160a56 56 0 1156-56 56.06 56.06 0 01-56 56zM104 312a56 56 0 1156-56 56.06 56.06 0 01-56 56zM256 312a56 56 0 1156-56 56.06 56.06 0 01-56 56zM408 312a56 56 0 1156-56 56.06 56.06 0 01-56 56zM104 464a56 56 0 1156-56 56.06 56.06 0 01-56 56zM256 464a56 56 0 1156-56 56.06 56.06 0 01-56 56zM408 464a56 56 0 1156-56 56.06 56.06 0 01-56 56z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                    <div class="collapse" id="collapseExample">
+                                        <div class="blog-sidebar">
+                                            <!-- Blog Search Well -->
+                                            <div class="search-block input-group">
+                                                <input type="text" class="form-control" placeholder="Search">
+                                            </div>
+                                            <!-- Blog Categories Well -->
+                                            <div class="blog-categories">
+                                                <h3 class="sub-title-2">Blog Categories</h3>
+                                                <div class="row">
+                                                    <div class="col-lg-6">
+                                                        <ul class="list-unstyled">
+                                                            <li><a class="node-hover" href="blog.html">Travels</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Business</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Photography</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Lifestyle</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Fashion</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /.col-lg-6 -->
+                                                </div><!-- /.row -->
+                                            </div><!-- /.blog-categories -->
+                                            <!-- Side Widget Well -->
+                                            <div class="recent-post">
+                                                <h5 class="sub-title-2">Recent Posts</h5>
+                                                <div class="row">
+                                                    <div class="col-lg-9 col-md-8 col-sm-9 col-xs-9">
+                                                        <a class="node-hover" href="single-post.html">How To Make
+                                                            Interesting Images On Boring Days.</a>
+                                                        <p class="date-post">July 16, 2017 at 16:10 PM</p>
+                                                    </div>
+                                                </div>
+                                                <div class="row post-1">
+                                                    <div class="col-lg-9 col-md-8 col-sm-9 col-xs-9">
+                                                        <a class="node-hover" href="single-post.html">TOP 20 Web
+                                                            Designs of the Week.</a>
+                                                        <p class="date-post">July 16, 2017 at 16:10 PM</p>
+                                                    </div>
+                                                </div>
+                                                <div class="row post-2">
+                                                    <div class="col-lg-9 col-md-8 col-sm-9 col-xs-9">
+                                                        <a class="node-hover" href="single-post.html">15 Things To
+                                                            Know About Travel.</a>
+                                                        <p class="date-post">July 16, 2017 at 16:10 PM</p>
+                                                    </div>
+                                                </div>
+                                            </div> <!-- /.recent-post -->
+                                            <div class="tags">
+                                                <h5 class="sub-title-2">Tags</h5>
+                                                <div class="row">
+                                                    <div class="col-lg-12">
+                                                        <ul class="sidebar-tags list-unstyled">
+                                                            <li><a class="node-hover" href="blog.html">Travels</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Business</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Photography</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Lifestyle</a>
+                                                            </li>
+                                                            <li><a class="node-hover" href="blog.html">Fashion</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div><!-- /.col-lg-12 -->
+                                                </div><!-- /.row -->
+                                            </div><!-- /.tags -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- post item -->
+                        <div class="row single-post-item">
+                            <div class="offset-md-2 col-md-8 latest-post-img">
+                                <div class="latest-post-info">
+                                    <div class="post-date"><span>July 15, 2018 at 13:10 PM</span></div>
+                                    <div class="post-tags">
+                                        <ul class="list-unstyled">
+                                            <li><a class="node-hover" href="blog.html">Travels</a>
+                                            </li>
+                                            <li><a class="node-hover" href="blog.html">Business</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <img class="img-fluid" src="assets/img/works/1.webp" loading="lazy" alt="img">
+                                <div class="latest-post-text">
+                                    <p>In dictum quam eget metus hendrerit, accumsan finibus orci egestas. Nam non
+                                        turpis sit amet ligula aliquam tincidunt dignissim nec lorem. Aliquam erat
+                                        volutpat. Nulla feugiat suscipit velit, vestibulum dictum justo rhoncus ut.In
+                                        dictum quam eget metus hendrerit, accumsan finibus orci egestas. Nam non turpis
+                                        sit amet ligula aliquam tincidunt dignissim nec lorem. Aliquam erat volutpat.
+                                        Nulla feugiat suscipit velit, vestibulum dictum justo rhoncus ut.In dictum quam
+                                        eget metus hendrerit, accumsan finibus orci egestas. Nam non turpis sit amet
+                                        ligula aliquam tincidunt dignissim nec lorem.</p>
+                                    <blockquote class="block-quote">
+                                        <p>"Totam perspiciatis assumenda provident minima deserunt sit ipsa, libero
+                                            magnam veritatis voluptas nam error aperiam voluptates ab officiis cumque
+                                            harum commodi ipsum et sapiente fugiat quasi."</p>
+                                    </blockquote>
+                                    <p>In dictum quam eget metus hendrerit, accumsan finibus orci egestas. Nam non
+                                        turpis sit amet ligula aliquam tincidunt dignissim nec lorem. Aliquam erat
+                                        volutpat. Nulla feugiat suscipit velit, vestibulum dictum justo rhoncus ut.In
+                                        dictum quam eget metus hendrerit, accumsan finibus orci egestas. Nam non turpis
+                                        sit amet ligula aliquam tincidunt dignissim nec lorem. Aliquam erat volutpat.
+                                        Nulla feugiat suscipit velit, vestibulum dictum justo rhoncus ut.In dictum quam
+                                        eget metus hendrerit, accumsan finibus orci egestas. Nam non turpis sit amet
+                                        ligula aliquam tincidunt dignissim nec lorem.</p>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Arrows -->
+                        <div class="arrows-obj">
+                            <a class="node-hover arrow-left" href="single-post.html">
+                                <div class="node-hover project-arrow">
+                                    <div class="arrow-text">Prev</div>
+                                </div>
+                            </a>
+                            <nav aria-label="Page navigation example">
+                                <ul class="pagination">
+                                    <li class="page-item active"><a class="node-hover page-link" href="single-post.html">1</a></li>
+                                    <li class="page-item"><a class="node-hover page-link" href="single-post.html">2</a></li>
+                                    <li class="page-item"><a class="node-hover page-link" href="single-post.html">3</a></li>
+                                </ul>
+                            </nav>
+                            <a class="node-hover arrow-right" href="single-post.html">
+                                <div class="node-hover project-arrow">
+                                    <div class="arrow-text">Next</div>
+                                </div>
+                            </a>
+                        </div>
+                    </section>
+                    <!-- Other Posts -->
+                    <section class="other-posts">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h6 class="s-title"><span class="icon-title"></span>Other Posts</h6>
+                                </div>
+                            </div>
+                            <div class="row other-posts-container">
+                                <div class="col-md-4">
+                                    <a class="node-hover post-link" href="single-post.html"><img class="img-fluid" width="640"
+                                            height="640" src="assets/img/blog/1.webp" loading="lazy" alt="img">
+                                        <p>TOP 20 Web Designs of the Week</p>
+                                    </a>
+                                </div>
+                                <div class="col-md-4">
+                                    <a class="node-hover post-link" href="single-post.html"><img class="img-fluid" width="640"
+                                            height="640" src="assets/img/blog/2.webp" loading="lazy" alt="img">
+                                        <p>15 Things To Know About Travel.</p>
+                                    </a>
+                                </div>
+                                <div class="col-md-4">
+                                    <a class="node-hover post-link" href="single-post.html"><img class="img-fluid" width="640"
+                                            height="640" src="assets/img/blog/3.webp" loading="lazy" alt="img">
+                                        <p>How To Make Interesting Images On Boring Days.</p>
+                                    </a>
+                                </div>
+                            </div><!-- /.row -->
+                        </div><!-- /.container -->
+                    </section>
+                </div><!-- /.scrollbar -->
+                <!-- Footer Section -->
+                <footer class="footer">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="footer-menu">
+                                    <ul>
+                                        <li><a class="node-hover" href="about.html">About</a>
+                                        </li>
+                                        <li><a class="node-hover" href="portfolio-grid.html">Portfolio</a></li>
+                                        <li><a class="node-hover" href="blog.html">Blog</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="contacts-info">
+                                    <span>Lagos, Nigeria · Global Remote</span>
+                                    <span>WhatsApp · Book a Consult</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <span class="ftr-email">hello@ikodiyas.com</span>
+                            </div>
+                        </div>
+                        <div class="copyright">
+                            <p>&copy; 2026 Ikodiyas. Every Clip Matters. Every Story Counts.</p>
+                            <div class="social-link">
+                                <a href="https://x.com/" class="node-hover wrap-button-link">
+                                    <span>tw</span>
+                                    <span class="button-link-hover">tw</span>
+                                </a>
+                                <a href="https://www.facebook.com/" class="node-hover wrap-button-link">
+                                    <span>fb</span>
+                                    <span class="button-link-hover">fb</span>
+                                </a>
+                                <a href="https://www.instagram.com/" class="node-hover wrap-button-link">
+                                    <span>in</span>
+                                    <span class="button-link-hover">in</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div><!-- /.wrap-content -->
+    <!-- Scroll Top Button -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- Scripts -->
+    <script src="assets/js/googlemap.js"></script>
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCLP7vS2Gto8vLFtVv-H28mTsK0V9MzM8E&amp;callback=initMap&amp;loading=async"></script>
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/lib/swiper/swiper.min.js"></script>
+    <script src="assets/lib/bootstrap-5.3.2/js/bootstrap.min.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/lib/node-cursor/node-cursor.js"></script>
+    <script src="assets/lib/scrollTop/scroll-top.js"></script>
+    <script src="assets/js/main-threee209.js?v=1.0.0"></script>
+    <script src="assets/lib/contact-form/validator.min.js"></script>
+    <script src="assets/lib/contact-form/form-scripts.js"></script>
+    <script src="assets/lib/splitting/splitting.min.js"></script>
+    <script src="assets/lib/glightbox/glightbox.js"></script>
+    <script src="assets/js/indexe209.js?v=1.0.0"></script>
+</body>
+
+
+</html>
